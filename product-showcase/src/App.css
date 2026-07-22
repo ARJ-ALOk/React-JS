@@ -1,0 +1,26 @@
+.App {
+  min-height: 100vh;
+  padding : 2rem;
+  background: linear-gradient(135deg,#667eee 0%, #764ba2 100%)
+
+}
+  
+header {
+  text-align: center;
+  color: white;
+  margin-bottom: 3rem;
+
+}
+header h1 {
+  font-size: 3rem;
+  margin : 0;
+  text-shadow: 2px 2px 4px rgba(0,0, 0, 0.3);
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin : 0 auto;
+}
