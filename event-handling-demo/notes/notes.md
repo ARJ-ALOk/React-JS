@@ -99,3 +99,44 @@ export default Counter
 
 now we write these handlers in more proffession way
 
+import React, { useState } from "react";
+import CounterButton from "./CounterButton";
+
+function Counter() {
+    const [count, setCount] = useState(0);
+
+    const handleIncrement = () => {
+        setCount((prevCount) => prevCount + 1);
+    };
+
+    const handleDecrement = () => {
+        setCount((prevCount) => prevCount - 1);
+    };
+
+    const handleResetCount = () => {
+        setCount(0);
+    };
+
+    const handleDoubleIncrement = () => {
+        setCount((prevCount) => prevCount + 2);
+    };
+
+    return (
+        <div style={{ textAlign: "center", padding: "20px" }}>
+            <h2>Interactive Counter</h2>
+            <div style={{ fontSize: "2rem", margin: "20px" }}>Count: {count}</div>
+            <div>
+                <CounterButton onButtonClick={handleDecrement} color="green">-</CounterButton>
+                <CounterButton onButtonClick={handleIncrement} color="orange">+</CounterButton>
+                <CounterButton onButtonClick={handleDoubleIncrement} color="orange">+2</CounterButton>
+                <CounterButton onButtonClick={handleResetCount} color="red">Reset</CounterButton>
+            </div>
+        </div>
+    );
+}
+
+export default Counter;
+
+Now we want a button which can incriment by different amount
+
+
